@@ -1,0 +1,53 @@
+match_date,opponent,competition,match_type,goals,team,notes
+2002-10-07,Moreirense,Primeira Liga,HOME,2,Sporting CP,Первый дубль в карьере
+2003-08-06,Inter Milan,Champions League,AWAY,1,Manchester United,Первый гол в ЛЧ
+2003-11-01,Portsmouth,Premier League,AWAY,1,Manchester United,
+2004-06-12,Greece,Euro 2004,NEUTRAL,1,Portugala,Первый гол на Евро
+2005-11-06,Chelsea,Premier League,HOME,1,Manchester United,
+2006-02-26,Wigan,League Cup Final,NEUTRAL,2,Manchester United,Первый трофей
+2007-03-31,Blackburn,Premier League,AWAY,1,Manchester United,
+2008-01-12,Newcastle,Premier League,HOME,2,Manchester United,
+2008-04-23,Barcelona,Champions League,NEUTRAL,1,Manchester United,
+2009-09-23,Xerez,La Liga,HOME,2,Real Madrid,Первый дубль за Реал
+2009-10-21,Milan,Champions League,AWAY,1,Real Madrid,
+2010-05-05,Mallorca,La Liga,AWAY,2,Real Madrid,
+2010-10-23,Racing Santander,La Liga,HOME,3,Real Madrid,Первый хет-трик за Реал
+2011-01-09,Villarreal,La Liga,AWAY,2,Real Madrid,
+2011-05-07,Sevilla,La Liga,HOME,4,Real Madrid,Первый покер
+2012-04-11,Atletico Madrid,La Liga,HOME,1,Real Madrid,
+2013-02-09,Sevilla,La Liga,AWAY,1,Real Madrid,
+2013-09-17,Galatasaray,Champions League,AWAY,3,Real Madrid,Хет-трик
+2014-01-06,Celta Vigo,La Liga,HOME,2,Real Madrid,
+2014-09-16,Basel,Champions League,HOME,1,Real Madrid,
+2015-04-05,Granada,La Liga,AWAY,5,Real Madrid,Первый пента-трик
+2015-09-12,Espanyol,La Liga,HOME,5,Real Madrid,Второй пента-трик
+2016-04-12,Wolfsburg,Champions League,HOME,3,Real Madrid,Хет-трик
+2016-07-06,Wales,Euro 2016,NEUTRAL,1,Portugala,Полуфинал Евро
+2017-02-11,Osasuna,La Liga,HOME,1,Real Madrid,
+2017-04-18,Bayern Munich,Champions League,HOME,2,Real Madrid,
+2018-03-18,Girona,La Liga,AWAY,3,Real Madrid,Хет-трик
+2018-06-15,Spain,World Cup 2018,NEUTRAL,3,Portugala,Хет-трик на ЧМ
+2018-09-19,Young Boys,Champions League,AWAY,3,Juventus,Хет-трик за Юве
+2019-01-16,Milan,Supercoppa Italiana,NEUTRAL,1,Juventus,
+2019-03-12,Atletico Madrid,Champions League,HOME,3,Juventus,Хет-трик
+2019-11-14,Lithuania,Euro 2020 Qualifying,AWAY,4,Portugala,Покер
+2020-02-02,Fiorentina,Serie A,HOME,1,Juventus,
+2020-07-20,Lazio,Serie A,AWAY,2,Juventus,
+2020-11-29,Barcelona,Champions League,HOME,2,Juventus,Дубль против Барсы
+2021-09-11,Newcastle,Premier League,HOME,2,Manchester United,Возвращение в АПЛ
+2021-10-02,Everton,Premier League,AWAY,1,Manchester United,
+2021-11-23,Villarreal,Champions League,HOME,2,Manchester United,
+2022-03-12,Tottenham,Premier League,HOME,3,Manchester United,Хет-трик
+2022-04-16,Norwich,Premier League,AWAY,3,Manchester United,Хет-трик
+2022-11-24,Ghana,World Cup 2022,NEUTRAL,1,Portugala,Гол с пенальти
+2022-12-06,Switzerland,World Cup 2022,NEUTRAL,1,Portugala,
+2023-01-19,Al Taawoun,Saudi Pro League,HOME,2,Al Nassr,Дебют за Аль-Насср
+2023-02-25,Damac,Saudi Pro League,AWAY,1,Al Nassr,
+2023-03-29,Luxembourg,Euro 2024 Qualifying,AWAY,2,Portugala,
+2023-05-23,Al Shabab,Saudi Pro League,HOME,1,Al Nassr,
+2023-06-17,Bosnia,Euro 2024 Qualifying,HOME,1,Portugala,
+2023-08-12,Al Fateh,Saudi Pro League,AWAY,2,Al Nassr,
+2023-09-08,Slovakia,Euro 2024 Qualifying,AWAY,1,Portugala,
+2023-10-13,Slovakia,Euro 2024 Qualifying,HOME,2,Portugala,
+2023-11-24,Al Akhdoud,Saudi Pro League,HOME,1,Al Nassr,
+2024-01-01,Al Ittihad,Saudi Pro League,AWAY,2,Al Nassr,
